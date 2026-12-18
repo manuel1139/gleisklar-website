@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gleisklar – KI-Beratung für den Mittelstand</title>
+<meta name="claude:search" content="Eine kleine Firmen-Homepage mit Impressum und Datenschutzerklärung für eine KI-Beratung, die kleine und mittlere Unternehmen beim Einstieg in künstliche Intelligenz begleitet. Sie zeigt drei Beratungspakete mit Preisen, einen 90-Tage-Ablauf und einen Kontaktbereich. Gestaltet in Dunkelblau, Weiß und Orange mit einer Bahnlinie als Leitmotiv. Auch: Landingpage, Onepager, Beraterwebsite.">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#FAFBFA,#0E2730);--ink:light-dark(#36505A,#C9D8DA);--head:light-dark(#12303B,#F3F6F5);--soft:light-dark(#E9F0EE,#16394A);--deep:#12303B;--acc:#F47B2A;--accText:light-dark(#A33F08,#FF9A52);--line:light-dark(#C9D6D5,#2A4B57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Semi Condensed',Arial,sans-serif;color:var(--head);margin:0;line-height:1.08;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px;font-weight:600}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.lead{font-size:19px;max-width:62ch;margin-top:14px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#C9D8DA}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:700 24px 'Barlow Semi Condensed',Arial,sans-serif;color:#F3F6F5;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:18px;height:18px;border-radius:50%;border:5px solid var(--acc)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:500;padding:10px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:#FF9A52}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#start"><i></i>Gleisklar</a>
+<ul><li><a href="#pakete">Pakete</a></li><li><a href="#ablauf">Ablauf</a></li><li><a href="#haltung">Haltung</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+</div></nav>
+
+<style>
+.hero{background:var(--deep);color:#C9D8DA;padding:80px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(44px,7vw,84px);color:#F3F6F5;max-width:13ch}
+.hero .lead{color:#C9D8DA;font-size:clamp(19px,2vw,23px)}
+.btn{display:inline-block;margin-top:32px;background:var(--acc);color:#12303B;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;font-size:18px}
+.btn:hover,.btn:focus-visible{background:#FF9A52}
+.rail{position:relative;margin-top:72px;height:190px}
+.rail::before{content:"";position:absolute;left:0;right:-24px;top:22px;height:8px;background:var(--acc)}
+.stops{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.stops li{padding-top:62px;position:relative;color:#F3F6F5;font-weight:600;font-size:18px}
+.stops li::before{content:"";position:absolute;left:0;top:8px;width:36px;height:36px;border-radius:50%;background:var(--deep);border:8px solid var(--acc)}
+.stops span{display:block;font-weight:400;color:#A9BFC3;font-size:16px}
+@media(max-width:700px){.stops{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:8px}.rail{height:auto;padding-bottom:40px}.stops li:nth-child(n+3)::before{display:none}.stops li:nth-child(n+3){padding-top:16px}}
+</style>
+<header class="hero" id="start"><div class="wrap">
+<h1>KI im Mittelstand – einfach einsteigen</h1>
+<p class="lead">Wir helfen kleinen und mittleren Unternehmen, KI dort einzusetzen, wo sie Zeit spart. Ohne Großprojekt, mit festem Ende und mit dem ganzen Team.</p>
+<a class="btn" href="#kontakt">Kostenloses Erstgespräch</a>
+<div class="rail"><ol class="stops">
+<li>Verstehen<span>Wo kostet Arbeit heute Zeit?</span></li>
+<li>Auswählen<span>Eine Aufgabe, ein Werkzeug</span></li>
+<li>Testen<span>Im Alltag, mit kleiner Gruppe</span></li>
+<li>Entscheiden<span>Ausweiten oder beenden</span></li>
+</ol></div>
+</div></header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
+.facts b{display:block;font:700 clamp(56px,7vw,80px)/1 'Barlow Semi Condensed',Arial,sans-serif;color:var(--accText)}
+.facts p{margin-top:10px}
+.src{font-size:14px;margin-top:40px;opacity:.85}
+@media(max-width:800px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="warum"><div class="wrap">
+<h2>Warum jetzt der richtige Zeitpunkt ist</h2>
+<p class="lead">Viele Betriebe zögern noch. Meist nicht wegen der Kosten, sondern weil Wissen und klare Regeln fehlen. Genau da setzen wir an.</p>
+<div class="facts">
+<div><b>33 %</b><p>der kleinen Unternehmen mit 10 bis 49 Beschäftigten nutzen bereits KI.</p></div>
+<div><b>65 %</b><p>der Zögernden nennen fehlendes Wissen als Grund. Das lässt sich ändern.</p></div>
+<div><b>40 %</b><p>weniger Zeit für Schreibaufgaben zeigte ein Versuch des MIT. Was Sie gewinnen, zeigt Ihr eigener Test.</p></div>
+</div>
+<p class="src">Quellen: Statistisches Bundesamt, 24.11.2026; Noy und Zhang (MIT), Science 2023.</p>
+</div></section>
+
+<style>
+#pakete{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.card{background:var(--bg);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.card.main{background:var(--deep);color:#C9D8DA}.card.main h3,.card.main .price{color:#F3F6F5}
+.card ul{margin:0;padding-left:22px}.card li{margin-bottom:6px}
+.price{margin-top:auto;padding-top:12px;font:700 28px 'Barlow Semi Condensed',Arial,sans-serif;color:var(--head)}
+.price small{font:500 17px Barlow,Arial,sans-serif;display:block;opacity:.85}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pakete"><div class="wrap">
+<h2>Drei Pakete, die aufeinander aufbauen</h2>
+<p class="lead">Jedes Paket ist einzeln buchbar. Nach jeder Etappe entscheiden Sie neu, ob es weitergeht.</p>
+<div class="cards">
+<div class="card"><h3>KI-Check</h3><p>Für Betriebe, die wissen wollen, ob sich KI lohnt.</p><ul><li>Gespräche mit Leitung und Team</li><li>Liste der besten Einsatzmöglichkeiten</li><li>Erste Prüfung von Daten und Risiken</li></ul><p class="price">1.200 €<small>2 Wochen</small></p></div>
+<div class="card main"><h3>KI-Pilot</h3><p>Für Betriebe, die es im eigenen Alltag testen wollen.</p><ul><li>Auswahl und Einrichtung des Werkzeugs</li><li>Schulung der Testgruppe</li><li>Begleitung und Messung vorher und nachher</li></ul><p class="price">4.000 €<small>11 Wochen</small></p></div>
+<div class="card"><h3>KI im Betrieb</h3><p>Für Betriebe, die den Test ausweiten wollen.</p><ul><li>Weitere Abteilungen anschließen</li><li>KI-Lotsen aus dem Team ausbilden</li><li>Regeln und Werkzeuge aktuell halten</li></ul><p class="price">800 €<small>pro Monat</small></p></div>
+</div>
+<p class="src">Preise zzgl. Lizenzkosten und Umsatzsteuer, soweit sie anfällt.</p>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps em{font-style:normal;font-weight:600;color:var(--accText)}
+.steps h3{font-size:22px}
+@media(max-width:600px){.steps li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="ablauf"><div class="wrap">
+<h2>In 90 Tagen zum ersten Ergebnis</h2>
+<p class="lead">Ein überschaubarer Test mit festem Ende statt eines Großprojekts.</p>
+<ol class="steps">
+<li><em>Woche 1 bis 2</em><div><h3>Verstehen</h3><p>Gespräche in den Abteilungen, Aufgaben sammeln, Ausgangswerte messen.</p></div></li>
+<li><em>Woche 3 bis 4</em><div><h3>Auswählen</h3><p>Eine Aufgabe, ein Werkzeug und ein Ziel festlegen. Datenschutz klären.</p></div></li>
+<li><em>Woche 5 bis 10</em><div><h3>Testen</h3><p>Kleine Gruppe schulen, im Alltag ausprobieren, jede Woche nachbessern.</p></div></li>
+<li><em>Woche 11 bis 13</em><div><h3>Entscheiden</h3><p>Vorher und nachher vergleichen, dann ausweiten, anpassen oder beenden.</p></div></li>
+</ol>
+</div></section>
+
+<style>
+#haltung{background:var(--soft)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.rules div{background:var(--bg);border-radius:16px;padding:28px}
+.rules p{margin-top:8px}
+@media(max-width:800px){.rules{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="haltung"><div class="wrap">
+<h2>Wie wir arbeiten</h2>
+<p class="lead">KI gelingt nur mit den Menschen, die täglich damit arbeiten. Deshalb gelten bei uns vier Regeln.</p>
+<div class="rules">
+<div><h3>Das Team redet mit</h3><p>Die Belegschaft nennt die lästigsten Aufgaben. Daraus entsteht der erste Test.</p></div>
+<div><h3>Ein Mensch gibt frei</h3><p>KI macht Vorschläge. Bevor etwas das Haus verlässt, prüft immer ein Mensch.</p></div>
+<div><h3>Daten bleiben geschützt</h3><p>Nur geprüfte Werkzeuge mit Vertrag. Kunden- und Personaldaten haben in privaten Konten nichts zu suchen.</p></div>
+<div><h3>Ehrlich, auch beim Nein</h3><p>Lohnt sich KI für eine Aufgabe nicht, sagen wir das. Der Ausstieg ist nach jeder Etappe möglich.</p></div>
+</div>
+</div></section>
+
+<style>
+#kontakt{background:var(--deep);color:#C9D8DA}
+#kontakt h2{color:#F3F6F5}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:8px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;background:#16394A;border-radius:16px;padding:32px;font-size:19px}
+.contact dt{color:#A9BFC3}.contact dd{margin:0;color:#F3F6F5;font-weight:600;overflow-wrap:anywhere}
+.todo{color:#FF9A52;font-weight:500}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="kontakt"><div class="wrap contact">
+<div>
+<h2>Lassen Sie uns 30 Minuten über eine Aufgabe sprechen, die Sie heute Zeit kostet.</h2>
+<p class="lead">Das Erstgespräch ist kostenlos. Danach wissen Sie, ob ein KI-Check für Sie sinnvoll ist.</p>
+</div>
+<dl>
+<dt>Ansprechpartner</dt><dd>Manuel Kampert</dd>
+<dt>Telefon</dt><dd><a href="tel:+491704241459">0170 4241459</a></dd>
+<dt>E-Mail</dt><dd><a href="mailto:manuel.kampert@googlemail.com">manuel.kampert@googlemail.com</a></dd>
+<dt>Ort</dt><dd>76669 Bad Schönborn</dd>
+</dl>
+</div></section>
+
+<style>
+#datenschutz{padding:64px 0}
+#datenschutz h3{font-size:22px;margin:32px 0 8px}
+#datenschutz p,#datenschutz li{max-width:75ch}
+#datenschutz ul{padding-left:22px}
+</style>
+<section id="datenschutz"><div class="wrap">
+<h2>Datenschutzerklärung</h2>
+<h3>1. Verantwortlicher</h3>
+<p>Manuel Kampert, Gleisklar, Küfergasse 18, 76669 Bad Schönborn, Telefon: <a href="tel:+491704241459">0170 4241459</a>, E-Mail: <a href="mailto:manuel.kampert@googlemail.com">manuel.kampert@googlemail.com</a></p>
+<h3>2. Aufruf dieser Website</h3>
+<p>Diese Website wird bei Microsoft Azure gehostet (Microsoft Ireland Operations Ltd., Irland). Beim Aufruf verarbeitet der Hoster technisch notwendige Daten, etwa IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browsertyp. Das ist nötig, um die Seite sicher auszuliefern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung. Eine Übermittlung in die USA ist nicht ausgeschlossen; Microsoft ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+<h3>3. Keine Cookies, kein Tracking</h3>
+<p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und lädt keine Inhalte von Drittanbietern. Die Schriften liegen auf dem eigenen Server.</p>
+<h3>4. Kontakt per E-Mail oder Telefon</h3>
+<p>Wenn Sie mich kontaktieren, verarbeite ich Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO). Die Daten werden gelöscht, sobald sie nicht mehr gebraucht werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<h3>5. Ihre Rechte</h3>
+<ul><li>Auskunft, Berichtigung und Löschung Ihrer Daten</li><li>Einschränkung der Verarbeitung und Datenübertragbarkeit</li><li>Widerspruch gegen eine Verarbeitung nach Art. 6 Abs. 1 lit. f DSGVO</li><li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde</li></ul>
+<p class="src">Stand: Dezember 2026</p>
+</div></section>
+
+<style>
+footer{background:#0B2029;color:#A9BFC3;padding:40px 0;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+footer h3{font-size:18px;color:#F3F6F5;margin-bottom:8px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap">
+<div id="impressum"><h3>Impressum</h3><p>Angaben gemäß § 5 DDG</p><p style="margin-top:8px">Gleisklar – Manuel Kampert<br>Küfergasse 18<br>76669 Bad Schönborn</p><p style="margin-top:8px">Telefon: <a href="tel:+491704241459">0170 4241459</a><br>E-Mail: <a href="mailto:manuel.kampert@googlemail.com">manuel.kampert@googlemail.com</a></p><p style="margin-top:8px">Verantwortlich für den Inhalt: Manuel Kampert, Anschrift wie oben</p></div>
+<div><h3>Rechtliches</h3><p><a href="#datenschutz">Datenschutzerklärung</a></p><p style="margin-top:16px">© 2026 Gleisklar · Manuel Kampert</p></div>
+</div></footer>
+
+</body>
+</html>
